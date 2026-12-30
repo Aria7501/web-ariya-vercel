@@ -1,0 +1,11 @@
+HOSTING DI VERCEL
+1. Buat repo di GitHub, unggah SEMUA isi folder ini (index.html harus ada di paling luar repo).
+2. vercel.com > Add New > Project > pilih repo. Framework Preset: Other. Klik Deploy.
+3. Di project: Storage > Create > Blob > pilih akses PUBLIC > hubungkan ke project.
+4. (Opsional) Ganti kode admin: Settings > Environment Variables > ADMIN_PASSWORD.
+5. Deployments > Redeploy (wajib, supaya penyimpanan aktif).
+6. Upload file: buka https://nama-situs.vercel.app/admin.html
+
+Batas upload 4 MB per file (JPG, PNG, WEBP, PDF).
+File yang diunggah bisa dilihat siapa saja yang membuka situs.
+Jangan tulis password di dalam file mana pun.

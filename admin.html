@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Kelola file</title><link rel="stylesheet" href="assets/css/style.css">
+<style>main{max-width:460px;margin:auto;padding:40px 16px}input{width:100%;font:inherit;padding:10px;margin:6px 0 16px;background:#fff;border:1px solid var(--sage);border-radius:8px}li{display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none;margin:12px 0}li button{padding:8px 14px;cursor:pointer}</style>
+</head><body><main>
+<h2>Kelola file</h2>
+<p id="msg" role="status"></p>
+<form id="login"><label>Password<input type="password" id="pw" required></label><button class="btn">Masuk</button></form>
+<div id="panel" hidden>
+  <form id="up">
+    <label>Judul<input id="title" required maxlength="80"></label>
+    <label>File (JPG, PNG, WEBP, PDF, maks 4 MB)<input type="file" id="file" accept=".jpg,.jpeg,.png,.webp,.pdf" required></label>
+    <button class="btn">Unggah</button>
+  </form>
+  <ul id="list"></ul>
+</div>
+<p><a href="index.html">← Kembali ke portofolio</a></p>
+</main><script src="assets/js/admin.js"></script></body></html>
